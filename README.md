@@ -57,11 +57,6 @@
 <h2>Activity</h2>
 <br>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madee16&show_icons=true&theme=tokyonight&border_color=30363d&bg_color=0d1117&hide_rank=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madee16&layout=compact&theme=tokyonight&border_color=30363d&bg_color=0d1117" alt="Top languages" />
-</p>
-<br>
-<p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=madee16&theme=tokyo-night&bg_color=0d1117&hide_border=true&area=true" alt="GitHub activity graph" />
 </p>
 <br>
